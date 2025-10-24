@@ -1,0 +1,34 @@
+import java.util.Scanner;
+
+public class Solution_5 {
+
+    // 5) Write a Java program that takes the purchase amount as input and calculates the final payable amount after applying the discount.
+
+    //     1. If the purchase amount is less than 500, no discount is applied.
+
+    //     2. If the purchase amount is between 500 and 1000, a 10% discount is applied.
+
+    //     3. If the purchase amount is greater than 1000 a 20% discount is applied.
+
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+
+        System.out.print("Enter the purchase amount: ");
+        double amount = obj.nextDouble();
+        double discount = 0;
+
+        if (amount < 500) {
+            discount = 0;
+        } else if (amount >= 500 && amount <= 1000) {
+            discount = amount * 0.10;
+        } else {
+            discount = amount * 0.20;
+        }
+
+        double finalAmount = amount - discount;
+
+        System.out.println("Discount Applied: " + discount);
+        System.out.println("Final Payable Amount: " + finalAmount);
+    }
+}
